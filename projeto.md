@@ -10,7 +10,7 @@ permalink: /projeto/
   <p class="page-lead">Um controle touch para Mobile Legends: Bang Bang no PC, construído com Android e Windows.</p>
 </div>
 
-<div class="prose">
+<div class="prose" markdown="1">
 
 ## Objetivo
 
