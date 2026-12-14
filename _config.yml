@@ -1,0 +1,11 @@
+title: AndroidPad MLBB
+description: "Projeto para transformar seu celular Android em um controle touch para jogar Mobile Legends: Bang Bang no PC."
+url: "https://box-cod.github.io"
+baseurl: "/androidpad-mlbb-site"
+lang: "pt-BR"
+timezone: "America/Sao_Paulo"
+markdown: kramdown
+permalink: /devlog/:year/:month/:day/:title/
+
+exclude:
+  - README.md

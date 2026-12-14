@@ -1,0 +1,14 @@
+---
+layout: default
+---
+<article class="article">
+  <a class="back-link" href="{{ '/devlog/' | relative_url }}">← Voltar ao devlog</a>
+  <header class="article-header">
+    <p class="eyebrow">DIÁRIO DE DESENVOLVIMENTO · {{ page.date | date: "%d/%m/%Y" }}</p>
+    <h1>{{ page.title }}</h1>
+    {% if page.summary %}<p class="article-summary">{{ page.summary }}</p>{% endif %}
+  </header>
+  <div class="prose article-body">
+    {{ content }}
+  </div>
+</article>
